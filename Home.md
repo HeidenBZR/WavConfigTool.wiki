@@ -44,7 +44,7 @@ The _.reclist_ and _.mask_ files are made in YAML style and are parsed with a li
 
 # About errors and data loss
 
-As a developer, I'm nearby and can fix something; so if something is bothering you, please don’t just put up with it. Write me about it. If an error occurs, you should not just look for workarounds, write to me, I will fix it. If you seem to have lost a project, don’t silently come to terms with it and do it all over again, most likely it can be restored, write to me, well, or see the paragraph about backups. Respect your time and efforts. WavConfigTool was created precisely because it annoyed me to do the same thing a bunch of times.
+As a developer, I'm nearby and can fix something; so if something is bothering you, please don’t just put up with it. Report me about it. If an error occurs, you should not just look for workarounds, write to me, I will fix it. If you seem to have lost a project, don’t silently come to terms with it and do it all over again, most likely it can be restored, write to me, well, or see the paragraph about backups. Respect your time and efforts. WavConfigTool was created precisely because it annoyed me to do the same thing a bunch of times.
 
 # If you see an error window
 
@@ -60,5 +60,5 @@ If you did not just test, if you was actually configuring your voicebank, then *
 
 Everything has hotkeys in the wavconfigtool. For the most part, tips for them are in the File / Edit menu, except perhaps switching the phoneme type, they are: alt + V, alt + C, alt + R, or alt + 1/2/3 (well, you understood).
 
-If somewhere the combination does not work, does not match, or somewhere you need a hotkey but it is not there, or some kind of hotkey is uncomfortable, write me please.
+If somewhere the combination does not work, does not match, or somewhere you need a hotkey but it is not there, or some kind of hotkey is uncomfortable, report me please.
 
