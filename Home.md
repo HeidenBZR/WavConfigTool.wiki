@@ -8,8 +8,8 @@ It's still alpha, so **be carefull** and **read backup section**.
 
 # Installation
 
-[WavConfigTool](https://vk.com/away.php?to=https%3A%2F%2Fyadi.sk%2Fd%2Fb72QwD0fPCGwdA&cc_key=) alpha-41
-[Settings](https://vk.com/away.php?to=https%3A%2F%2Fyadi.sk%2Fd%2FY9pKjcMe8tlYhg&cc_key=) v.11
+[WavConfigTool](https://yadi.sk/d/_Mhqh8UAM-m--g) alpha-43
+[Settings](https://yadi.sk/d/p3WWdtub1COORg) v.12
 
 There's no normal installation, sorry.
 1. Unzip the WavConfigTool archive in the folder, where you want your program to be.
