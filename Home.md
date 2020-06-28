@@ -8,7 +8,7 @@ It's still alpha, so **be carefull** and **read backup section**.
 
 # Installation
 
-[WavConfigTool](https://yadi.sk/d/_Mhqh8UAM-m--g) alpha-43
+[WavConfigTool](https://yadi.sk/d/kQxdIRN4J2df1w) alpha-44
 [Settings](https://yadi.sk/d/p3WWdtub1COORg) v.12
 
 There's no normal installation, sorry.
