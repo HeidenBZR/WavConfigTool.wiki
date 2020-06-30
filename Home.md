@@ -8,7 +8,7 @@ It's still alpha, so **be carefull** and **read backup section**.
 
 # Installation
 
-[WavConfigTool](https://yadi.sk/d/kQxdIRN4J2df1w) alpha-44
+[WavConfigTool](https://github.com/HeidenBZR/WavConfigTool/releases/tag/v0.2.1) v0.2.1
 [Settings](https://yadi.sk/d/p3WWdtub1COORg) v.12
 
 There's no normal installation, sorry.
