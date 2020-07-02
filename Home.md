@@ -8,8 +8,7 @@ It's still alpha, so **be carefull** and **read backup section**.
 
 # Installation
 
-[WavConfigTool](https://github.com/HeidenBZR/WavConfigTool/releases/tag/v0.2.1) v0.2.1
-[Settings](https://yadi.sk/d/p3WWdtub1COORg) v.12
+[WavConfigTool v0.2.1, Settings v13](https://github.com/HeidenBZR/WavConfigTool/releases/tag/v0.2.2)
 
 There's no normal installation, sorry.
 1. Unzip the WavConfigTool archive in the folder, where you want your program to be.
