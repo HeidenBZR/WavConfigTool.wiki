@@ -31,6 +31,8 @@ You can click the gear icon with right button (or click the wavfile outside the 
 
 # How can I make a configuration for my own reclist
 
+UPD: I made a first raw version of the [.reclist file tutorial](https://github.com/HeidenBZR/WavConfigTool/wiki/Reclist-file).
+
 ...I will fill that later. You can try something similar, anyway. All config files are in "settings" folder, you have a shortcut for it. All of them can be edited in notepad, although I strongly recommend you notepad++.
 
 The _.reclist_ files defines, what are you gonna configure. There you write phonemes, samples and their phonemes.
@@ -40,6 +42,8 @@ The _.mask_ files are used to remove things you don't need. By default program w
 The _.wtr_ files (Wavconfig Text Replace) allow you to control, how your aliases must look like. Do you put a space in VC? Etc. Below the common rules you can place simple text replaces. For example, you can make hiragana aliases with that. It supports regular expressions.
 
 The _.reclist_ and _.mask_ files are made in YAML style and are parsed with a library, so read about that format and be carefull.
+
+You have WavConfigHelper.exe in the program folder. It's a simple console tool, that can help you with debugging your reclist. Run it and type "help" to see the list and description of the commands.
 
 # About errors and data loss
 
