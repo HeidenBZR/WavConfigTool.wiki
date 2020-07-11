@@ -3,7 +3,7 @@ The **reclist** file is the only necessary file for WavConfigTool, the .mask and
 ## YAML
 
 The file syntax is YAML, you may want to read about this format:
-https://ru.wikipedia.org/wiki/YAML
+https://en.wikipedia.org/wiki/YAML
 
 Pay attention to:
 - Spaces. They can easily break the whole syntax and file will not be read.
@@ -39,9 +39,19 @@ I highly recommend that you use Notepad++ or another program that can display sp
 
 
 
+Take a look at the existing files to see an example. You can find the Settings archive on [Release Page](https://github.com/HeidenBZR/WavConfigTool/releases).
+
 ## WavConfigHelper
 
 WavConfigHelper is a console tool that contains simple WavConfig commands, such as debugging your reclist. It is located in the program folder, open it and write "help" to get a list of commands. The most important part of the check is the YAML syntax.
+
+## Phonemes
+
+Things you know about vowels and consonants may not be so important in WavConfigTool and UTAU :) 
+
+- **Vowel** is a phoneme, that will be stretched, when you stretch the note.
+- **Consonant** is a phoneme that won't be stretched, when you stretch the note, however, it may, if you want to pronounce the syllable stressed.
+- **Rest** is a void between phonemes, and also at the beginning and the ending of the file. It has special meaning and used to configure beginning and ending aliases. **The `-` symbol is reserved for rest**, so you can't use it as vowel and consonant. If your reclist have such vowel/consonant, put other symbol (like `'` for example), and then in .wtr you can replace it back to `-`.
 
 ## The pipeline
 
@@ -50,9 +60,9 @@ There are two ways to create a .reclist file, directly or from .wsettings file.
 ### Directly
 
 1. Create a .reclist file in 'Settings' folder: you have a shortcut in the program folder, and you can open it with menu Folder/Settings in WavConfigTool. The file should have your reclist format (VCV/CV/etc), language, and optionally the reclist author name. 
-2. Open it in your editor. Fill the Phonemes section. You can copy past it from the existing reclist and replace phonemes with yours. Remember about spectial symbols.
+2. Open it in your text editor. Fill the Phonemes section. You can copy from the existing reclist and replace the phonemes with yours. Remember about special symbols.
 3. Start with the "Files" section. At first you better only fill one or two lines.
-4. Run WavConfigHelper.exe, and test your reclist there. If you see message "Failed to read file. Check YAML settings", then check it. Pay attention to the spaces, dashed, and special symbols.
+4. Run WavConfigHelper.exe, and test your reclist there. If you see message "Failed to read file. Check YAML settings", re-check your reclist file. Pay attention to the spaces, dashes, and special symbols.
 5. As soon as the helper says reclist is OK, the reclist will also appear in WavConfigTool reclist list.
 6. Now you can fill the rest files. Would be nice idea to run WavConfigHelper several times, to find possible errors as early as possible.
 
@@ -68,6 +78,14 @@ There are two ways to create a .reclist file, directly or from .wsettings file.
 6. Check you reclist with WavConfigHelper.
 
 Now you have your .reclist ready. With that, all possible aliases will be generated, and the aliases will be formed with default rules. To change that, you'll need .mask and .wtr files.
+
+## "Failed to read file. Check YAML syntax".
+
+If you checked any mentioned thing, or just if you made the whole reclist before debug it, it would be difficult to find the error.
+
+To debug your reclist, copy it to any other .reclist file (like test.reclist), or make a backup of your reclist. Then, remove all "files" definitions, except the first one, and check it with the helper. If it failed, you know where to look for the error. If passed, put back all files, and remove half of them. Check again. Keep checking separated parts to define which parts is breaking the file.
+
+There was a [request](https://github.com/HeidenBZR/WavConfigTool/issues/28) for a detailed YAML debugger, but it's not made for now.
 
 ## F.A.Q.
 
