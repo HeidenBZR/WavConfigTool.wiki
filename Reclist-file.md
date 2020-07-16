@@ -16,8 +16,7 @@ I highly recommend that you use Notepad++ or another program that can display sp
 
 ## Content
 
-
-
+```
 	Phonemes
 	{
 		string[] Vowels;
@@ -36,10 +35,37 @@ I highly recommend that you use Notepad++ or another program that can display sp
 		Phonemes Phonemes;
 		WavParams[] Files;
 	}
+```
 
+Here is a short example from CVC RUS:
 
+```
+Phonemes:
+  Vowels:
+  - a
+  Consonants:
+  - b
+  - v
+Files:
+- Filename: babab
+  Phonemes:
+  - b
+  - a
+  - b
+  - a
+  - b
+  Description: бабаб
+- Filename: vavav
+  Phonemes:
+  - v
+  - a
+  - v
+  - a
+  - v
+  Description: вавав
+```
 
-Take a look at the existing files to see an example. You can find the Settings archive on [Release Page](https://github.com/HeidenBZR/WavConfigTool/releases).
+Also take a look at the existing files. You can find the Settings archive on [Release Page](https://github.com/HeidenBZR/WavConfigTool/releases).
 
 ## WavConfigHelper
 
